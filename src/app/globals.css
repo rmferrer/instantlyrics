@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-exact-glow: #facc15;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  @apply bg-neutral-950 text-neutral-100 antialiased;
+}
+
+.lyrics-body {
+  white-space: pre-wrap;
+  line-height: 1.7;
+}
